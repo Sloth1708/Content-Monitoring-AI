@@ -1,0 +1,11 @@
+{
+  "stats": {
+    "total_requests": 0,
+    "successful_requests": 0,
+    "failed_requests": 0,
+    "average_latency_ms": 0.0,
+    "label_counts": {},
+    "last_updated": null
+  },
+  "history": []
+}

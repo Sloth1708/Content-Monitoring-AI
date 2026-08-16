@@ -1,0 +1,8 @@
+services:
+  content-safety-api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      MODEL_ID: strangerguardhf/nsfw-image-detection
+    restart: unless-stopped
